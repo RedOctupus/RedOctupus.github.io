@@ -66,10 +66,7 @@ const pageContent = {
         outcome: "The prototype demonstrates dynamic workflow generation, cross-app execution, reusable workflow memory, and reduced repeated planning/token cost, making practical agent capability easier for non-expert users to access.",
         contribution: "I built the browser-oriented CLI information acquisition module, allowing the agent to safely collect, extract, and format browser search results for downstream workflow execution.",
         technologies: ["AI Agent", "CLI", "MCP", "Workflow Automation", "Tool Use", "Browser Information Retrieval"],
-        links: [
-          { label: "Live Prototype", href: "https://prototype-kohl-one.vercel.app/" },
-          { label: "GitHub Repo", href: "https://github.com/OpenUniflo/prototype" }
-        ]
+        links: []
       },
       {
         title: "Dual-Stage AI Safety Inspection System",
@@ -195,10 +192,7 @@ const pageContent = {
         outcome: "原型展示了动态工作流生成、跨应用执行、可复用工作流记忆，以及降低重复规划/token 成本的能力，让非专家用户更容易获得实用的 Agent 能力。",
         contribution: "我负责浏览器信息获取 CLI 模块，让 Agent 能够安全地收集、抽取并格式化浏览器搜索结果，用于后续工作流执行。",
         technologies: ["AI Agent", "CLI", "MCP", "工作流自动化", "工具调用", "浏览器信息获取"],
-        links: [
-          { label: "在线原型", href: "https://prototype-kohl-one.vercel.app/" },
-          { label: "GitHub 仓库", href: "https://github.com/OpenUniflo/prototype" }
-        ]
+        links: []
       },
       {
         title: "双阶段 AI 安全监测系统",
