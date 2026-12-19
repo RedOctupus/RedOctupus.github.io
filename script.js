@@ -100,13 +100,10 @@ content.en = {
           { label: "Problem", value: "AI systems are becoming more capable, but many users still struggle to use them effectively. Beginners often have trouble structuring tasks, selecting tools, and repeating good workflows, which limits the practical value they can get." },
           { label: "Data", value: "No fixed dataset. The system operates on user requests, local files, local applications, and reusable workflow records." },
           { label: "Approach", value: "Our team developed Uniflow as a workflow platform that turns user intent into executable multi-step AI solutions. It can invoke tools including skills, CLI, and MCP integrations, run workflows across local applications, and save effective execution logic for later reuse." },
-          { label: "Outcome", value: "We delivered a working prototype and public repository that demonstrate dynamic workflow generation, reusable solution logic, and a lower-friction path for users to access practical AI capability without rebuilding the process from scratch each time." },
+          { label: "Outcome", value: "We delivered a working prototype that demonstrates dynamic workflow generation, reusable solution logic, and a lower-friction path for users to access practical AI capability without rebuilding the process from scratch each time." },
           { label: "Contribution", value: "I built the browser-oriented CLI module that lets the system safely capture, extract, and format information from browser search results for downstream task execution." }
         ],
-        links: [
-          { label: "Live Prototype", href: "https://prototype-kohl-one.vercel.app/" },
-          { label: "GitHub Repo", href: "https://github.com/OpenUniflo/prototype" }
-        ]
+        links: []
       },
       {
         title: "Dual-Stage AI Safety Inspection System",
@@ -280,13 +277,10 @@ content.zh = {
           { label: "问题", value: "AI 系统越来越强，但很多用户仍然很难高效地把它们真正用起来。初学者往往不擅长拆解任务、选择工具和复用有效流程，因此难以稳定获得实际价值。" },
           { label: "数据", value: "没有固定数据集。系统围绕用户请求、本地文件、本地应用和可复用工作流记录进行运行。" },
           { label: "方法", value: "我们团队开发了 Uniflow，把用户意图转成可执行的多步骤 AI 解决方案。系统可调用 skills、CLI 和 MCP 等工具，执行跨本地应用工作流，并把有效执行逻辑保存下来供后续类似任务复用。" },
-          { label: "结果 / 价值", value: "项目已经完成可运行原型并公开仓库，展示了动态工作流生成、可复用方案逻辑，以及让用户无需每次重新规划就能更低门槛使用 AI 能力的可行路径。" },
+          { label: "结果 / 价值", value: "项目已经完成可运行原型，展示了动态工作流生成、可复用方案逻辑，以及让用户无需每次重新规划就能更低门槛使用 AI 能力的可行路径。" },
           { label: "我的贡献", value: "我负责面向浏览器信息获取的 CLI 模块，让系统可以安全地抓取、提取并格式化浏览器搜索结果，供后续任务调用。" }
         ],
-        links: [
-          { label: "在线原型", href: "https://prototype-kohl-one.vercel.app/" },
-          { label: "GitHub 仓库", href: "https://github.com/OpenUniflo/prototype" }
-        ]
+        links: []
       },
       {
         title: "双阶段 AI 安全监测系统",
